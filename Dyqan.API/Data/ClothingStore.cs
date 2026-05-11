@@ -6,7 +6,6 @@ public static class ClothingStore
     [
         new Clothing { Id = 1, Emri = "Bluzë e bardhë", Brandi = "Zara", Madhesia = "M", Cmimi = 1500, Kategoria = "Bluza", NeStoq = true },
         new Clothing { Id = 2, Emri = "Xhinse klasike", Brandi = "Levi's", Madhesia = "32", Cmimi = 3200, Kategoria = "Pantallona", NeStoq = true },
-        new Clothing { Id = 3, Emri = "Jakete dimri", Brandi = "H&M", Madhesia = "L", Cmimi = 4500, Kategoria = "Jakete", NeStoq = false },
         new Clothing { Id = 4, Emri = "Këpucë sporti", Brandi = "Nike", Madhesia = "42", Cmimi = 6000, Kategoria = "Këpucë", NeStoq = true },
     ];
 
